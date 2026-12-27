@@ -6,11 +6,11 @@ Part of The 151 Universe family of apps.
 
 ## Download
 
-Version 0.16.0, from the [latest release](https://github.com/FrankTheRagnetto/151-Health/releases/latest):
+Version 0.16.0, from the [latest release](https://github.com/the151universe/151-Health/releases/latest):
 
-- **Android**: [151-health-0.16.0.apk](https://github.com/FrankTheRagnetto/151-Health/releases/latest/download/151-health-0.16.0.apk)
-- **Linux (x64)**: [151-health-0.16.0-linux-x64.AppImage](https://github.com/FrankTheRagnetto/151-Health/releases/latest/download/151-health-0.16.0-linux-x64.AppImage) – make it executable (`chmod +x`) and run it. It needs FUSE 2 (`libfuse2`), or run it with `--appimage-extract-and-run`.
-- **Windows (x64)**: [151-health-0.16.0-windows-x64.zip](https://github.com/FrankTheRagnetto/151-Health/releases/latest/download/151-health-0.16.0-windows-x64.zip) – unpack it and run `151 Health.exe`. **Untested:** this build has never been started on a Windows PC yet; if it does not open, please open an issue.
+- **Android**: [151-health-0.16.0.apk](https://github.com/the151universe/151-Health/releases/latest/download/151-health-0.16.0.apk)
+- **Linux (x64)**: [151-health-0.16.0-linux-x64.AppImage](https://github.com/the151universe/151-Health/releases/latest/download/151-health-0.16.0-linux-x64.AppImage) – make it executable (`chmod +x`) and run it. It needs FUSE 2 (`libfuse2`), or run it with `--appimage-extract-and-run`.
+- **Windows (x64)**: [151-health-0.16.0-windows-x64.zip](https://github.com/the151universe/151-Health/releases/latest/download/151-health-0.16.0-windows-x64.zip) – unpack it and run `151 Health.exe`. **Untested:** this build has never been started on a Windows PC yet; if it does not open, please open an issue.
 
 **Android** – download the APK on the phone, open it and allow your browser to install apps when Android asks. If you already have a copy of this app that you built yourself, uninstall it first: Android does not update an app signed with a different key. Release APKs are signed with the certificate SHA-256 `BA:F6:6C:75:55:C0:EE:8A:72:ED:FF:86:93:2B:78:A5:97:37:A5:8E:F8:B0:FE:D2:27:D2:D9:D6:8C:64:8F:B1` (`apksigner verify --print-certs <file>.apk`).
 
